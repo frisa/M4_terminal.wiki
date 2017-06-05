@@ -3,4 +3,4 @@ The application shall be used to load the ELF file to the embedded board. The im
 will be extended with the Ethernet. This application loads the ELF file parse the file according its content and loads
 the .text section to the target. The application was developed and tested on the Linux Mint.
 
-![Parsing the ELF file](file:///home/jan/Pictures/M4%20Terminal_002.png)
+![Parsing the ELF file](https://github.com/frisa/M4_terminal/blob/master/SS_ELF_Parsing.png)
